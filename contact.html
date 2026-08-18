@@ -1,0 +1,109 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Contact — Corpseified</title>
+<link rel="stylesheet" href="styles.css">
+<style>
+  form{display:flex;flex-direction:column;gap:16px;margin-top:24px;}
+  label{
+    font-family:var(--mono);font-size:11px;letter-spacing:0.1em;text-transform:uppercase;
+    color:var(--ink-dim);display:block;margin-bottom:6px;
+  }
+  input,textarea{
+    width:100%;background:var(--panel-raised);border:1px solid var(--line);color:var(--ink);
+    font-family:var(--serif);font-size:15px;padding:12px 14px;
+  }
+  input:focus,textarea:focus{outline:1px solid var(--formalin);border-color:var(--formalin);}
+  textarea{min-height:130px;resize:vertical;}
+</style>
+</head>
+<body>
+
+<div class="topstrip">
+  <div class="wrap">
+    <span>CASE NO. 000&ndash;CORPSEIFIED</span>
+    <span class="status">STATUS: ACTIVE</span>
+  </div>
+</div>
+
+<nav class="tabs">
+  <div class="wrap">
+    <a href="index.html">Home</a>
+    <a href="discography.html">Discography</a>
+    <a href="merch.html">Merch</a>
+    <a href="contact.html" class="active">Contact</a>
+  </div>
+</nav>
+
+<main>
+  <div class="wrap">
+    <span class="eyebrow">Correspondence — Booking &amp; Inquiries</span>
+    <h1 style="font-size:clamp(2rem,6vw,3rem);">Contact</h1>
+
+    <div class="panel" style="margin-top:24px;">
+      <span class="corner tl"></span><span class="corner tr"></span>
+      <span class="corner bl"></span><span class="corner br"></span>
+
+      <dl class="fields">
+        <dt>Booking</dt><dd>booking@corpseified-example.com</dd>
+        <dt>General</dt><dd>contact@corpseified-example.com</dd>
+        <dt>Response</dt><dd>Within 3–5 days</dd>
+      </dl>
+
+      <p>
+        For show offers, please include the date, city/venue, proposed lineup,
+        and guarantee or door split up front — it speeds things along.
+      </p>
+
+      <form action="mailto:booking@corpseified-example.com" method="post" enctype="text/plain">
+        <div>
+          <label for="name">Name</label>
+          <input id="name" name="Name" type="text" required>
+        </div>
+        <div>
+          <label for="email">Email</label>
+          <input id="email" name="Email" type="email" required>
+        </div>
+        <div>
+          <label for="subject">Subject</label>
+          <input id="subject" name="Subject" type="text" placeholder="Booking inquiry — city, date">
+        </div>
+        <div>
+          <label for="message">Message</label>
+          <textarea id="message" name="Message" required placeholder="Venue, date, proposed lineup, guarantee..."></textarea>
+        </div>
+        <div class="btnrow" style="margin-top:4px;">
+          <button class="btn" type="submit">Send Inquiry</button>
+        </div>
+      </form>
+      <p style="font-family:var(--mono);font-size:11px;color:var(--ink-faint);margin-top:14px;">
+        Note: this opens your email client with the message pre-filled — replace
+        the addresses above with your real booking contact, or swap this form for
+        a service like Formspree if you'd rather not use mailto.
+      </p>
+    </div>
+
+    <div class="cutline">✂ — — — — — — — — — — — — — — — — — — — — — — — —</div>
+
+    <h2>Follow</h2>
+    <div class="btnrow" style="margin-top:0;">
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">Bandcamp</a>
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">Spotify</a>
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn ghost" href="#" target="_blank" rel="noopener">YouTube</a>
+    </div>
+
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <span>CORPSEIFIED — FILE RETAINED FOR REFERENCE</span>
+    <span>&copy; 2026</span>
+  </div>
+</footer>
+
+</body>
+</html>
